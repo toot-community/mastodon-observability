@@ -1,3 +1,12 @@
+# Mastodon Observability (toot.community, archived)
+
+> [!IMPORTANT]
+> **This repository is an archive.** [toot.community](https://toot.community) closed on 28 October 2026 and this code is no longer maintained. It is kept public as a reference for SLO-based monitoring of a Mastodon instance: Jsonnet/Grafonnet dashboards, recording and alerting rules, and the runbooks they link to.
+
+This repository contains the Jsonnet/Grafonnet code that powered observability for the toot.community Mastodon instance (up to ~35,000 users) from November 2025 until its closure. The companion infrastructure repository is [toot.community/platform](https://code.jorijn.dev/toot.community/platform).
+
+- Questions about the code: [@jorijn@jorijn.social](https://jorijn.social/@jorijn)
+
 # Mastodon Observability (toot.community)
 
 This repository contains the Jsonnet/Grafonnet code that powers observability for the toot.community Mastodon instance. It is published as a reference for how we run monitoring in production.
